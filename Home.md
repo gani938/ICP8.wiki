@@ -1,6 +1,6 @@
 ### Pair Programmer Github URL
 
-To be updated...
+https://github.com/Madhukar1268/icp8/wiki
 
 ### Objective
 
